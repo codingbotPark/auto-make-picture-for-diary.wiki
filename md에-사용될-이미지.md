@@ -4,3 +4,8 @@
 
 ![GIF](https://user-images.githubusercontent.com/85085375/178867507-6e12109d-f54f-4c0d-ae12-c3c28c23d097.gif)
 
+![image](https://user-images.githubusercontent.com/85085375/178878147-495da7e9-6678-448f-a724-708d3e0ac66c.png)
+
+![image](https://user-images.githubusercontent.com/85085375/178877509-21986dc8-0fc3-4afb-aac8-6ab67389f697.png)
+
+
